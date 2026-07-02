@@ -1,0 +1,21 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Logs (keep example logs in logs/examples/)
+logs/*.log
+!logs/examples/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
